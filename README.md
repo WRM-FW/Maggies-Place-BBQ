@@ -1,5 +1,12 @@
 # Maggie's Place BBQ — Official Website
 
+<p align="center">
+  <a href="https://img.shields.io/badge/Website-Static-555"><img src="https://img.shields.io/badge/Website-Static-555" alt="Static Website"></a>
+  <a href="https://img.shields.io/badge/HTML5-E34F26"><img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5"></a>
+  <a href="https://img.shields.io/badge/CSS3-1572B6"><img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3"></a>
+  <a href="https://img.shields.io/badge/JavaScript-Native-F7DF1E"><img src="https://img.shields.io/badge/JavaScript-Native-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript"></a>
+</p>
+
 中文说明见 [README.zh-CN.md](README.zh-CN.md)（documentation only — the site itself is English）.
 
 > **Slow-Cooked. Wood-Fired. Really Fricken Good BBQ.**  
